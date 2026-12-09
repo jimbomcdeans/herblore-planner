@@ -55,11 +55,11 @@ Potion storage in your bank is counted too. (This follows RuneLite's own Bank Ta
 You need JDK 11 or newer, and IntelliJ IDEA is the easiest option.
 
 1. Open this folder in IntelliJ as a Gradle project.
-2. Run `src/test/java/com/herbloreplanner/HerblorePlannerPluginTest.java`. This launches RuneLite with the plugin loaded. `build.gradle` already turns on `-ea` and developer mode.
+2. Run `./gradlew run` in IntelliJ's terminal, or double-click **run** in the Gradle panel (under Tasks → other). RuneLite launches with the plugin loaded, in developer mode.
 3. Sign in with the Jagex account button in RuneLite's sidebar, pick your character, and press Play Now.
 4. Open your bank and click the green potion icon in the sidebar.
 
-Command line: `./gradlew shadowJar`, then `java -ea -jar build/libs/herblore-planner-1.0-all.jar --developer-mode`.
+Or build a single file to run elsewhere: `./gradlew shadowJar`, then `java -ea -jar build/libs/herblore-planner-unspecified-all.jar --developer-mode`.
 
 Unit tests: `./gradlew test`.
 
