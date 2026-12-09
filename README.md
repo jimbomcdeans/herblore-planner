@@ -44,7 +44,9 @@ All of these are right in the panel under **Options** (click to collapse). They'
 | Filter bank in setup view | In a potion's setup view, the bank shows only that step's items |
 | Never recommend | Potions you don't want (too expensive, or you can't get the secondary), e.g. `Anti-venom, Surge potion`. Commas or new lines both work, so you can paste a list. |
 
-The bank is saved per account, so the panel still works after you close the bank or log in again. Open your bank once to update it. Your inventory counts too, so withdrawing doesn't change the totals, and the plan updates as you make potions.
+RuneLite can only see your bank while it's open, so the plugin keeps a saved copy for each of your accounts. It's still there after you log out or restart RuneLite, and each account only ever sees its own. Open your bank to refresh the copy.
+
+Your inventory counts too, so withdrawing doesn't change the totals, and the plan updates as you make potions.
 
 Potion storage in your bank is counted too. (This follows RuneLite's own Bank Tags code, but hasn't been tested on an account with potion storage unlocked yet. If your numbers look off, please open an issue.)
 
@@ -80,5 +82,3 @@ The planning logic is plain Java with no RuneLite code, so you can read and test
 All potions, levels, XP and ingredients live in `engine/RecipeBook.java`, in `standard()`. Each potion is one line.
 
 **Left out on purpose:** divine potions (about 2 XP each, and they'd use up your super combats), Guthix rest, weapon poison+/++, extended stamina, Armadyl brew, the coral potions, and quest-only potions. Huasca cleaning XP is set to 0 because it hasn't been confirmed.
-
-**Plugin Hub:** the plugin only reads and displays information (no input automation, nothing hidden revealed), so it should be acceptable for submission. To submit, fill in `author` and `support` in `runelite-plugin.properties`, push this to a public GitHub repo, and follow the plugin-hub repo's submission steps.
