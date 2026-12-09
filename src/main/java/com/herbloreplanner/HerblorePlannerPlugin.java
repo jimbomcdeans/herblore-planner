@@ -556,6 +556,13 @@ public class HerblorePlannerPlugin extends Plugin
 			return;
 		}
 
+		// Not in a setup view, so our bank filter shouldn't be open. Bank Tags' "Remember last tag tab"
+		// can reopen it after a restart, which shows an empty bank. Close it if so.
+		if (bankOpen())
+		{
+			clearBankFilter();
+		}
+
 		// Shopping list prices, per item you'd buy (4-dose potions for potions), and the total to spend.
 		// Only when "Show GE prices" is on, and never in Bank only mode (nothing is bought there).
 		Map<String, Long> buyPrices = new HashMap<>();
